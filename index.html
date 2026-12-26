@@ -1026,19 +1026,13 @@
     }
 
     .timeline::before {
-      content: '';
-      position: absolute;
-      top: 10px;
-      bottom: 10px;
-      left: 13px;
-      width: 2px;
-      background: linear-gradient(180deg, var(--burgundy-primary), var(--burgundy-border) 75%, transparent);
+      display: none;
     }
 
     .timeline-item {
       position: relative;
-      padding-left: 52px;
-      margin-bottom: 2rem;
+      padding-left: 0;
+      margin-bottom: 1.5rem;
     }
 
     .timeline-item:last-child {
@@ -1046,36 +1040,20 @@
     }
 
     .timeline-marker {
-      position: absolute;
-      top: 6px;
-      left: 0;
-      width: 28px;
-      height: 28px;
-      border-radius: 50%;
-      background: #FFFFFF;
-      border: 3px solid var(--burgundy-primary);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      box-shadow: 0 0 0 4px var(--burgundy-soft);
-      z-index: 2;
-      transition: transform 0.55s var(--ease-out);
-    }
-
-    .timeline-marker::after {
-      content: '';
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: var(--burgundy-primary);
+      display: none;
     }
 
     .experience-card {
       background: var(--bg-surface-solid);
       border: 1px solid var(--border-soft);
+      border-left: 4px solid var(--burgundy-primary);
       border-radius: var(--radius-lg);
       padding: 2rem;
       box-shadow: var(--shadow-sm);
+    }
+
+    .timeline-item:nth-child(2) .experience-card {
+      border-left-color: var(--gold-primary);
     }
 
     .exp-top {
@@ -1844,7 +1822,7 @@
       .pipeline-steps { grid-template-columns: repeat(2, 1fr); }
       .timeline::before { left: 11px; }
       .timeline-marker { width: 24px; height: 24px; }
-      .timeline-item { padding-left: 38px; }
+      .timeline-item { padding-left: 0; }
       .experience-card, .project-showcase-card, .contact-card { padding: 1.4rem; }
       .request-cv-band { padding: 1.8rem 1.4rem; }
       .floating-chip { display: none; }
