@@ -2783,17 +2783,17 @@
   <section class="section" id="contact">
     <div class="container">
       <div class="section-header">
-        <span class="section-tag">Let's Connect</span>
+        <span class="section-tag">Opportunities</span>
         <h2 class="section-title">Get In Touch</h2>
         <p class="section-desc">
-          Interested in discussing data engineering architectures, Spark optimization, GenAI workflows, or full-time Senior Data Engineer roles? Send a message!
+          Actively exploring full-time Senior Data Engineer roles (Hybrid / Remote). Recruiters and hiring teams can reach out directly below.
         </p>
       </div>
 
       <div class="contact-grid">
         <div class="contact-card tilt-3d">
           <h3>Contact Information</h3>
-          <p class="contact-sub">Reach out directly via email, LinkedIn, or GitHub. Typical response time is within 24 hours.</p>
+          <p class="contact-sub">Available for full-time opportunities, technical interviews, and recruiter calls. Typical response time is within 24 hours.</p>
 
           <div class="contact-list">
             <div class="contact-item">
@@ -2839,36 +2839,36 @@
         </div>
 
         <div class="contact-card tilt-3d">
-          <h3>Send a Quick Message</h3>
-          <p class="contact-sub">Click a quick topic to auto-fill, or type your inquiry directly:</p>
+          <h3>Reach Out About a Role</h3>
+          <p class="contact-sub">Select a topic to pre-fill your message, or write directly:</p>
 
           <div class="quick-tags">
-            <span class="quick-tag" onclick="fillSubject('Opportunity: Senior Data Engineer Role')">💼 Job Opportunity</span>
-            <span class="quick-tag" onclick="fillSubject('Request for Resume: Shivangi Mishra')">📄 Request Resume</span>
-            <span class="quick-tag" onclick="fillSubject('Request for Direct Phone Number: Shivangi Mishra')">📞 Request Phone No</span>
-            <span class="quick-tag" onclick="fillSubject('Discussion: Spark ETL & GenAI Architecture')">⚡ Tech Discussion</span>
+            <span class="quick-tag" onclick="fillSubject('Senior Data Engineer Opportunity', 'Hi Shivangi,\n\nI came across your profile and would like to discuss a full-time Senior Data Engineer opportunity with our team. Please let me know your availability for a quick call.\n\nBest regards,')">Full-Time Role</span>
+            <span class="quick-tag" onclick="fillSubject('Interview Invitation — Senior Data Engineer', 'Hi Shivangi,\n\nWe would like to schedule an introductory call / interview for a Data Engineer role. Please share a few convenient time slots.\n\nBest regards,')">Schedule Interview</span>
+            <span class="quick-tag" onclick="fillSubject('Resume Request — Shivangi Mishra', 'Hi Shivangi,\n\nCould you please share your updated resume for a Data Engineer opportunity we are currently hiring for?\n\nBest regards,')">Request Resume</span>
+            <span class="quick-tag" onclick="fillSubject('Phone Number Request — Shivangi Mishra', 'Hi Shivangi,\n\nCould you please share your contact number so we can connect regarding a Data Engineer role?\n\nBest regards,')">Request Phone No</span>
           </div>
 
           <form id="contactForm" onsubmit="handleFormSubmit(event)">
             <div class="form-grid">
               <div class="form-group">
                 <label for="senderName">Your Name</label>
-                <input id="senderName" class="form-control" type="text" placeholder="e.g. Priya Sharma / HR Team" required />
+                <input id="senderName" class="form-control" type="text" placeholder="Recruiter / Hiring Manager Name" required />
               </div>
               <div class="form-group">
-                <label for="senderEmail">Your Email</label>
-                <input id="senderEmail" class="form-control" type="email" placeholder="recruiter@company.com" required />
+                <label for="senderEmail">Work Email</label>
+                <input id="senderEmail" class="form-control" type="email" placeholder="name@company.com" required />
               </div>
             </div>
 
             <div class="form-group">
               <label for="subject">Subject</label>
-              <input id="subject" class="form-control" type="text" placeholder="What is this regarding?" required />
+              <input id="subject" class="form-control" type="text" placeholder="e.g. Senior Data Engineer role at Company" required />
             </div>
 
             <div class="form-group">
               <label for="message">Message</label>
-              <textarea id="message" class="form-control" placeholder="Share role details or your message..." required></textarea>
+              <textarea id="message" class="form-control" placeholder="Share role details, location / work mode, or interview availability..." required></textarea>
             </div>
 
             <button type="submit" class="btn btn-primary" style="width:100%;">
@@ -2890,7 +2890,7 @@
           <div class="brand-mark">SM</div>
           <div class="brand-text">
             <strong>Shivangi Mishra</strong>
-            <span>Senior Data Engineer · Big Data, AWS &amp; GenAI</span>
+            <span>Senior Data Engineer · PySpark, Apache Spark &amp; AWS</span>
           </div>
         </a>
         <ul class="footer-links">
@@ -3402,14 +3402,14 @@
       toastTimer = setTimeout(() => t.classList.remove('show'), 2800);
     }
 
-    function fillSubject(text) {
+    function fillSubject(text, bodyText) {
       const s = document.getElementById('subject');
       const m = document.getElementById('message');
       if (s) s.value = text;
-      if (m && !m.value) {
-        m.value = 'Hi Shivangi,\n\nI visited your portfolio and would like to connect regarding ' + text.toLowerCase() + '.\n\nBest regards,';
+      if (m) {
+        m.value = bodyText || ('Hi Shivangi,\n\nI visited your portfolio and would like to connect regarding ' + text.toLowerCase() + '.\n\nBest regards,');
       }
-      showToast('Inquiry form pre-filled!');
+      showToast('Message template ready');
     }
 
     function handleFormSubmit(e) {
