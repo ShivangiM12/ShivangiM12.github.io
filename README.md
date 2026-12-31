@@ -1,6 +1,6 @@
 # Shivangi Mishra — Portfolio
 
-Personal portfolio website for **Shivangi Mishra**, Senior Data Engineer specializing in PySpark, Apache Spark, AWS, and batch ETL pipelines.
+Personal portfolio website for **Shivangi Mishra**, Data Engineer specializing in PySpark, Apache Spark, AWS, and batch ETL pipelines.
 
 ## Live Site
 
@@ -16,4 +16,4 @@ Personal portfolio website for **Shivangi Mishra**, Senior Data Engineer special
 ## Contact
 
 - **LinkedIn:** [linkedin.com/in/ShivangiM15](https://linkedin.com/in/ShivangiM15)
-- **Email:** shivangi96mishraspn@gmail.com
+- **Email:** mishrashivangi.official@gmail.com
